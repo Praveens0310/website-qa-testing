@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "TC-F01",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "HTTP 200, title='Crypto Market Tracker \u2014 live prices, volume & liquidity'"
+  },
+  {
+    "id": "TC-F02",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "status='Live data fetched Thu, 03 Dec 2026 20:27:35 GMT'"
+  },
+  {
+    "id": "TC-F03",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "4 cards"
+  },
+  {
+    "id": "TC-F04",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "card=$1,799,834,521,486 api=$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F05",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "card=$322,477,420,820 api=$322,477,420,820"
+  },
+  {
+    "id": "TC-F06",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "card=11 api=11"
+  },
+  {
+    "id": "TC-F07",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "card=$52440.0 api=$52440"
+  },
+  {
+    "id": "TC-F08",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "20 rows"
+  },
+  {
+    "id": "TC-F09",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "ranks=1,2,3,4,5\u2026"
+  },
+  {
+    "id": "TC-F10",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "BTC/ETH/DOGE match"
+  },
+  {
+    "id": "TC-F11",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "changes match"
+  },
+  {
+    "id": "TC-F12",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "liquidity matches"
+  },
+  {
+    "id": "TC-F13",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "Top gainer: Zcash (ZEC) 14.28% \u00b7 Top loser: Bitcoin (BTC) -12.18% \u00b7 High-turnover assets (24h volume \u226510% of market cap)"
+  },
+  {
+    "id": "TC-F14",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "summary=9 api=9"
+  },
+  {
+    "id": "TC-F15",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "11 movers, alerts='Bitcoin (BTC): -12.18% in 24h \u00b7 BNB (BNB): -9.38% in 24h \u00b7 XRP (XRP): -9.08% in 24h \u00b7 Solana (SOL): '"
+  },
+  {
+    "id": "TC-F16",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "up-class seen=True, down-class seen=True"
+  },
+  {
+    "id": "TC-F18",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "Tracked market cap\n$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F19",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "errors=[]"
+  },
+  {
+    "id": "TC-U01",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "h1=1, h2=['Daily summary', 'Top 20 assets', '\u26a0\ufe0f Alerts \u2014 big 24h movers (\u2265 5%)']"
+  },
+  {
+    "id": "TC-U02",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "attribution/disclaimer check"
+  },
+  {
+    "id": "TC-U03",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "['#', 'Asset', 'Price (USD)', '24h change', '24h volume (USD)', 'Market cap (USD)', 'Liquidity: 24h vol / mkt cap']"
+  },
+  {
+    "id": "TC-U04",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "{'body': 'rgb(17, 17, 17)', 'muted': 'rgb(85, 85, 85)', 'bg': 'rgba(0, 0, 0, 0)'}"
+  },
+  {
+    "id": "TC-U05",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "0 focusable elements (page is read-only by design)"
+  },
+  {
+    "id": "TC-R01",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "overflow=0px"
+  },
+  {
+    "id": "TC-F01",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "HTTP 200, title='Crypto Market Tracker \u2014 live prices, volume & liquidity'"
+  },
+  {
+    "id": "TC-F02",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "status='Live data fetched Thu, 03 Dec 2026 20:27:39 GMT'"
+  },
+  {
+    "id": "TC-F03",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "4 cards"
+  },
+  {
+    "id": "TC-F04",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "card=$1,799,834,521,486 api=$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F05",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "card=$322,477,420,820 api=$322,477,420,820"
+  },
+  {
+    "id": "TC-F06",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "card=11 api=11"
+  },
+  {
+    "id": "TC-F07",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "card=$52440.0 api=$52440"
+  },
+  {
+    "id": "TC-F08",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "20 rows"
+  },
+  {
+    "id": "TC-F09",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "ranks=1,2,3,4,5\u2026"
+  },
+  {
+    "id": "TC-F10",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "BTC/ETH/DOGE match"
+  },
+  {
+    "id": "TC-F11",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "changes match"
+  },
+  {
+    "id": "TC-F12",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "liquidity matches"
+  },
+  {
+    "id": "TC-F13",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "Top gainer: Zcash (ZEC) 14.28% \u00b7 Top loser: Bitcoin (BTC) -12.18% \u00b7 High-turnover assets (24h volume \u226510% of market cap)"
+  },
+  {
+    "id": "TC-F14",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "summary=9 api=9"
+  },
+  {
+    "id": "TC-F15",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "11 movers, alerts='Bitcoin (BTC): -12.18% in 24h \u00b7 BNB (BNB): -9.38% in 24h \u00b7 XRP (XRP): -9.08% in 24h \u00b7 Solana (SOL): '"
+  },
+  {
+    "id": "TC-F16",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "up-class seen=True, down-class seen=True"
+  },
+  {
+    "id": "TC-F18",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "Tracked market cap\n$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F19",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "errors=[]"
+  },
+  {
+    "id": "TC-U01",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "h1=1, h2=['Daily summary', 'Top 20 assets', '\u26a0\ufe0f Alerts \u2014 big 24h movers (\u2265 5%)']"
+  },
+  {
+    "id": "TC-U02",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "attribution/disclaimer check"
+  },
+  {
+    "id": "TC-U03",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "['#', 'Asset', 'Price (USD)', '24h change', '24h volume (USD)', 'Market cap (USD)', 'Liquidity: 24h vol / mkt cap']"
+  },
+  {
+    "id": "TC-U04",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "{'body': 'rgb(17, 17, 17)', 'muted': 'rgb(85, 85, 85)', 'bg': 'rgba(0, 0, 0, 0)'}"
+  },
+  {
+    "id": "TC-U05",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "0 focusable elements (page is read-only by design)"
+  },
+  {
+    "id": "TC-R05",
+    "browser": "chromium",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "overflow=0px"
+  },
+  {
+    "id": "TC-F01",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "HTTP 200, title='Crypto Market Tracker \u2014 live prices, volume & liquidity'"
+  },
+  {
+    "id": "TC-F02",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "status='Live data fetched Thu, 03 Dec 2026 20:27:43 GMT'"
+  },
+  {
+    "id": "TC-F03",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "4 cards"
+  },
+  {
+    "id": "TC-F04",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "card=$1,799,834,521,486 api=$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F05",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "card=$322,477,420,820 api=$322,477,420,820"
+  },
+  {
+    "id": "TC-F06",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "card=11 api=11"
+  },
+  {
+    "id": "TC-F07",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "card=$52440.0 api=$52440"
+  },
+  {
+    "id": "TC-F08",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "20 rows"
+  },
+  {
+    "id": "TC-F09",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "ranks=1,2,3,4,5\u2026"
+  },
+  {
+    "id": "TC-F10",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "BTC/ETH/DOGE match"
+  },
+  {
+    "id": "TC-F11",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "changes match"
+  },
+  {
+    "id": "TC-F12",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "liquidity matches"
+  },
+  {
+    "id": "TC-F13",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "Top gainer: Zcash (ZEC) 14.28% \u00b7 Top loser: Bitcoin (BTC) -12.18% \u00b7 High-turnover assets (24h volume \u226510% of market cap)"
+  },
+  {
+    "id": "TC-F14",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "summary=9 api=9"
+  },
+  {
+    "id": "TC-F15",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "11 movers, alerts='Bitcoin (BTC): -12.18% in 24h \u00b7 BNB (BNB): -9.38% in 24h \u00b7 XRP (XRP): -9.08% in 24h \u00b7 Solana (SOL): '"
+  },
+  {
+    "id": "TC-F16",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "up-class seen=True, down-class seen=True"
+  },
+  {
+    "id": "TC-F18",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "Tracked market cap\n$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F19",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "errors=[]"
+  },
+  {
+    "id": "TC-U01",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "h1=1, h2=['Daily summary', 'Top 20 assets', '\u26a0\ufe0f Alerts \u2014 big 24h movers (\u2265 5%)']"
+  },
+  {
+    "id": "TC-U02",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "attribution/disclaimer check"
+  },
+  {
+    "id": "TC-U03",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "['#', 'Asset', 'Price (USD)', '24h change', '24h volume (USD)', 'Market cap (USD)', 'Liquidity: 24h vol / mkt cap']"
+  },
+  {
+    "id": "TC-U04",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "{'body': 'rgb(17, 17, 17)', 'muted': 'rgb(85, 85, 85)', 'bg': 'rgba(0, 0, 0, 0)'}"
+  },
+  {
+    "id": "TC-U05",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "0 focusable elements (page is read-only by design)"
+  },
+  {
+    "id": "TC-R02",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "FAIL",
+    "detail": "overflow=344px"
+  },
+  {
+    "id": "TC-R03",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "cards in viewport: [True, True, True, True]"
+  },
+  {
+    "id": "TC-R04",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "text overflows viewport: False"
+  },
+  {
+    "id": "TC-R06",
+    "browser": "chromium",
+    "viewport": "mobile",
+    "status": "FAIL",
+    "detail": "table width=718px vs viewport=390px"
+  },
+  {
+    "id": "TC-F17",
+    "browser": "chromium",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "status='Could not reach the CoinGecko API \u2014 please reload. (Failed to fetch)', rows=0"
+  },
+  {
+    "id": "TC-F01",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "HTTP 200, title='Crypto Market Tracker \u2014 live prices, volume & liquidity'"
+  },
+  {
+    "id": "TC-F02",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "status='Live data fetched Thu, 03 Dec 2026 20:27:51 GMT'"
+  },
+  {
+    "id": "TC-F03",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "4 cards"
+  },
+  {
+    "id": "TC-F04",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "card=$1,799,834,521,486 api=$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F05",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "card=$322,477,420,820 api=$322,477,420,820"
+  },
+  {
+    "id": "TC-F06",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "card=11 api=11"
+  },
+  {
+    "id": "TC-F07",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "card=$52440.0 api=$52440"
+  },
+  {
+    "id": "TC-F08",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "20 rows"
+  },
+  {
+    "id": "TC-F09",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "ranks=1,2,3,4,5\u2026"
+  },
+  {
+    "id": "TC-F10",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "BTC/ETH/DOGE match"
+  },
+  {
+    "id": "TC-F11",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "changes match"
+  },
+  {
+    "id": "TC-F12",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "liquidity matches"
+  },
+  {
+    "id": "TC-F13",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "Top gainer: Zcash (ZEC) 14.28% \u00b7 Top loser: Bitcoin (BTC) -12.18% \u00b7 High-turnover assets (24h volume \u226510% of market cap)"
+  },
+  {
+    "id": "TC-F14",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "summary=9 api=9"
+  },
+  {
+    "id": "TC-F15",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "11 movers, alerts='Bitcoin (BTC): -12.18% in 24h \u00b7 BNB (BNB): -9.38% in 24h \u00b7 XRP (XRP): -9.08% in 24h \u00b7 Solana (SOL): '"
+  },
+  {
+    "id": "TC-F16",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "up-class seen=True, down-class seen=True"
+  },
+  {
+    "id": "TC-F18",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "Tracked market cap\n$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F19",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "errors=[]"
+  },
+  {
+    "id": "TC-U01",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "h1=1, h2=['Daily summary', 'Top 20 assets', '\u26a0\ufe0f Alerts \u2014 big 24h movers (\u2265 5%)']"
+  },
+  {
+    "id": "TC-U02",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "attribution/disclaimer check"
+  },
+  {
+    "id": "TC-U03",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "['#', 'Asset', 'Price (USD)', '24h change', '24h volume (USD)', 'Market cap (USD)', 'Liquidity: 24h vol / mkt cap']"
+  },
+  {
+    "id": "TC-U04",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "{'body': 'rgb(17, 17, 17)', 'muted': 'rgb(85, 85, 85)', 'bg': 'rgba(0, 0, 0, 0)'}"
+  },
+  {
+    "id": "TC-U05",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "0 focusable elements (page is read-only by design)"
+  },
+  {
+    "id": "TC-R01",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "overflow=0px"
+  },
+  {
+    "id": "TC-F01",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "HTTP 200, title='Crypto Market Tracker \u2014 live prices, volume & liquidity'"
+  },
+  {
+    "id": "TC-F02",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "status='Live data fetched Thu, 03 Dec 2026 20:27:58 GMT'"
+  },
+  {
+    "id": "TC-F03",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "4 cards"
+  },
+  {
+    "id": "TC-F04",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "card=$1,799,834,521,486 api=$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F05",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "card=$322,477,420,820 api=$322,477,420,820"
+  },
+  {
+    "id": "TC-F06",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "card=11 api=11"
+  },
+  {
+    "id": "TC-F07",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "card=$52440.0 api=$52440"
+  },
+  {
+    "id": "TC-F08",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "20 rows"
+  },
+  {
+    "id": "TC-F09",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "ranks=1,2,3,4,5\u2026"
+  },
+  {
+    "id": "TC-F10",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "BTC/ETH/DOGE match"
+  },
+  {
+    "id": "TC-F11",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "changes match"
+  },
+  {
+    "id": "TC-F12",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "liquidity matches"
+  },
+  {
+    "id": "TC-F13",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "Top gainer: Zcash (ZEC) 14.28% \u00b7 Top loser: Bitcoin (BTC) -12.18% \u00b7 High-turnover assets (24h volume \u226510% of market cap)"
+  },
+  {
+    "id": "TC-F14",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "summary=9 api=9"
+  },
+  {
+    "id": "TC-F15",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "11 movers, alerts='Bitcoin (BTC): -12.18% in 24h \u00b7 BNB (BNB): -9.38% in 24h \u00b7 XRP (XRP): -9.08% in 24h \u00b7 Solana (SOL): '"
+  },
+  {
+    "id": "TC-F16",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "up-class seen=True, down-class seen=True"
+  },
+  {
+    "id": "TC-F18",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "Tracked market cap\n$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F19",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "errors=[]"
+  },
+  {
+    "id": "TC-U01",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "h1=1, h2=['Daily summary', 'Top 20 assets', '\u26a0\ufe0f Alerts \u2014 big 24h movers (\u2265 5%)']"
+  },
+  {
+    "id": "TC-U02",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "attribution/disclaimer check"
+  },
+  {
+    "id": "TC-U03",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "['#', 'Asset', 'Price (USD)', '24h change', '24h volume (USD)', 'Market cap (USD)', 'Liquidity: 24h vol / mkt cap']"
+  },
+  {
+    "id": "TC-U04",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "{'body': 'rgb(17, 17, 17)', 'muted': 'rgb(85, 85, 85)', 'bg': 'rgba(0, 0, 0, 0)'}"
+  },
+  {
+    "id": "TC-U05",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "0 focusable elements (page is read-only by design)"
+  },
+  {
+    "id": "TC-R05",
+    "browser": "firefox",
+    "viewport": "tablet",
+    "status": "PASS",
+    "detail": "overflow=0px"
+  },
+  {
+    "id": "TC-F01",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "HTTP 200, title='Crypto Market Tracker \u2014 live prices, volume & liquidity'"
+  },
+  {
+    "id": "TC-F02",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "status='Live data fetched Thu, 03 Dec 2026 20:28:02 GMT'"
+  },
+  {
+    "id": "TC-F03",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "4 cards"
+  },
+  {
+    "id": "TC-F04",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "card=$1,799,834,521,486 api=$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F05",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "card=$322,477,420,820 api=$322,477,420,820"
+  },
+  {
+    "id": "TC-F06",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "card=11 api=11"
+  },
+  {
+    "id": "TC-F07",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "card=$52440.0 api=$52440"
+  },
+  {
+    "id": "TC-F08",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "20 rows"
+  },
+  {
+    "id": "TC-F09",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "ranks=1,2,3,4,5\u2026"
+  },
+  {
+    "id": "TC-F10",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "BTC/ETH/DOGE match"
+  },
+  {
+    "id": "TC-F11",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "changes match"
+  },
+  {
+    "id": "TC-F12",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "liquidity matches"
+  },
+  {
+    "id": "TC-F13",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "Top gainer: Zcash (ZEC) 14.28% \u00b7 Top loser: Bitcoin (BTC) -12.18% \u00b7 High-turnover assets (24h volume \u226510% of market cap)"
+  },
+  {
+    "id": "TC-F14",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "summary=9 api=9"
+  },
+  {
+    "id": "TC-F15",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "11 movers, alerts='Bitcoin (BTC): -12.18% in 24h \u00b7 BNB (BNB): -9.38% in 24h \u00b7 XRP (XRP): -9.08% in 24h \u00b7 Solana (SOL): '"
+  },
+  {
+    "id": "TC-F16",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "up-class seen=True, down-class seen=True"
+  },
+  {
+    "id": "TC-F18",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "Tracked market cap\n$1,799,834,521,486"
+  },
+  {
+    "id": "TC-F19",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "errors=[]"
+  },
+  {
+    "id": "TC-U01",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "h1=1, h2=['Daily summary', 'Top 20 assets', '\u26a0\ufe0f Alerts \u2014 big 24h movers (\u2265 5%)']"
+  },
+  {
+    "id": "TC-U02",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "attribution/disclaimer check"
+  },
+  {
+    "id": "TC-U03",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "['#', 'Asset', 'Price (USD)', '24h change', '24h volume (USD)', 'Market cap (USD)', 'Liquidity: 24h vol / mkt cap']"
+  },
+  {
+    "id": "TC-U04",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "{'body': 'rgb(17, 17, 17)', 'muted': 'rgb(85, 85, 85)', 'bg': 'rgba(0, 0, 0, 0)'}"
+  },
+  {
+    "id": "TC-U05",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "0 focusable elements (page is read-only by design)"
+  },
+  {
+    "id": "TC-R02",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "FAIL",
+    "detail": "overflow=344px"
+  },
+  {
+    "id": "TC-R03",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "cards in viewport: [True, True, True, True]"
+  },
+  {
+    "id": "TC-R04",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "PASS",
+    "detail": "text overflows viewport: False"
+  },
+  {
+    "id": "TC-R06",
+    "browser": "firefox",
+    "viewport": "mobile",
+    "status": "FAIL",
+    "detail": "table width=718px vs viewport=390px"
+  },
+  {
+    "id": "TC-F17",
+    "browser": "firefox",
+    "viewport": "desktop",
+    "status": "PASS",
+    "detail": "status='Could not reach the CoinGecko API \u2014 please reload. (NetworkError when attempting', rows=0"
+  }
+]
